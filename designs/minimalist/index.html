@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - Minimalist</title>
+    <link rel="stylesheet" href="styles/main.css">
+    <link rel="stylesheet" href="styles/theme.css">
+</head>
+<body>
+    <nav class="nav">
+        <div class="nav-content">
+            <div class="nav-logo">Portfolio</div>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#resume">Resume</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <button class="theme-toggle" id="theme-toggle">🌙</button>
+        </div>
+    </nav>
+
+    <main class="main">
+        <section class="hero" id="home">
+            <h1 class="hero-title">David Schoenholz</h1>
+            <p class="hero-subtitle">Software Developer & Designer</p>
+            <div class="hero-cta">
+                <a href="#projects" class="btn btn-primary">View Work</a>
+                <a href="#contact" class="btn btn-secondary">Contact Me</a>
+            </div>
+        </section>
+
+        <section class="section about" id="about">
+            <div class="about-grid">
+                <div class="about-image">
+                    <div class="placeholder-avatar">DS</div>
+                </div>
+                <div class="about-content">
+                    <h2>About Me</h2>
+                    <p class="about-text">
+                        Passionate developer with expertise in building elegant, user-centered solutions. 
+                        Focused on creating clean, maintainable code and intuitive user experiences.
+                    </p>
+                    <div class="about-skills">
+                        <h4>Skills</h4>
+                        <div class="skills-list">
+                            <span class="skill">JavaScript</span>
+                            <span class="skill">Python</span>
+                            <span class="skill">React</span>
+                            <span class="skill">Node.js</span>
+                            <span class="skill">CSS</span>
+                            <span class="skill">Git</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section projects" id="projects">
+            <h2 class="section-title">Projects</h2>
+            <div class="projects-grid">
+                <article class="project-card">
+                    <div class="project-header">
+                        <h3>Project One</h3>
+                        <span class="project-category">Web</span>
+                    </div>
+                    <p class="project-desc">A beautiful web application built with modern technologies.</p>
+                    <div class="project-tech">
+                        <span>JavaScript</span>
+                        <span>CSS</span>
+                    </div>
+                    <div class="project-link">
+                        <a href="#" class="btn btn-primary btn-small">View Project</a>
+                    </div>
+                </article>
+                <article class="project-card">
+                    <div class="project-header">
+                        <h3>Project Two</h3>
+                        <span class="project-category">API</span>
+                    </div>
+                    <p class="project-desc">A RESTful API with clean architecture and excellent documentation.</p>
+                    <div class="project-tech">
+                        <span>Python</span>
+                        <span>FastAPI</span>
+                    </div>
+                    <div class="project-link">
+                        <a href="#" class="btn btn-primary btn-small">View Project</a>
+                    </div>
+                </article>
+                <article class="project-card">
+                    <div class="project-header">
+                        <h3>Project Three</h3>
+                        <span class="project-category">Mobile</span>
+                    </div>
+                    <p class="project-desc">A cross-platform mobile application for productivity.</p>
+                    <div class="project-tech">
+                        <span>React Native</span>
+                        <span>Expo</span>
+                    </div>
+                    <div class="project-link">
+                        <a href="#" class="btn btn-primary btn-small">View Project</a>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="section resume" id="resume">
+            <h2 class="section-title">Resume</h2>
+            <div class="resume-container">
+                <div class="resume-card">
+                    <div class="resume-header">
+                        <h3>Experience</h3>
+                    </div>
+                    <div class="resume-content">
+                        <ul>
+                            <li><span class="resume-role">Senior Developer</span><br><span class="resume-date">2022 - Present</span><br>Company Name</li>
+                            <li><span class="resume-role">Software Engineer</span><br><span class="resume-date">2020 - 2022</span><br>Previous Company</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="resume-card">
+                    <div class="resume-header">
+                        <h3>Education</h3>
+                    </div>
+                    <div class="resume-content">
+                        <ul>
+                            <li><span class="resume-role">B.S. Computer Science</span><br><span class="resume-date">2020</span><br>University Name</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section contact" id="contact">
+            <h2 class="section-title">Contact</h2>
+            <div class="contact-container">
+                <div class="contact-info">
+                    <h3>Get in Touch</h3>
+                    <p>I'm always open to discussing new projects and opportunities.</p>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <span class="contact-label">Email:</span>
+                            <span class="contact-value">hello@example.com</span>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-label">GitHub:</span>
+                            <span class="contact-value">github.com/username</span>
+                        </div>
+                    </div>
+                </div>
+                <form class="contact-form">
+                    <div class="form-group">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="4" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Send Message</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>Made with ❤️ by David Schoenholz</p>
+    </footer>
+
+    <script src="scripts/main.js"></script>
+</body>
+</html>

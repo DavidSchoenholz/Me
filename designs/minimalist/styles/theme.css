@@ -1,0 +1,173 @@
+/* Theme Styles for Minimalist Portfolio */
+
+/* Main Theme */
+:root {
+    --primary: #000000;
+    --primary-dark: #1a1a1a;
+    --secondary: #666666;
+    --accent: #333333;
+    --success: #22c55e;
+    --warning: #f59e0b;
+    --danger: #ef4444;
+    --bg-light: #ffffff;
+    --bg-dark: #1a1a1a;
+    --text-light: #000000;
+    --text-dark: #ffffff;
+    --border-light: #e5e5e5;
+    --border-dark: #404040;
+}
+
+/* Dark Theme */
+[data-theme="dark"] {
+    --primary: #000000;
+    --primary-dark: #1a1a1a;
+    --secondary: #888888;
+    --accent: #444444;
+    --success: #22c55e;
+    --warning: #f59e0b;
+    --danger: #ef4444;
+    --bg-light: #1a1a1a;
+    --bg-dark: #1a1a1a;
+    --text-light: #e5e5e5;
+    --text-dark: #333333;
+    --border-light: #404040;
+    --border-dark: #606060;
+}
+
+/* Theme Toggle Button */
+.theme-toggle {
+    font-size: 1.25rem;
+    cursor: pointer;
+    padding: 0.5rem;
+    border-radius: 50%;
+    background: transparent;
+    border: 1px solid var(--border-light);
+    transition: all 0.3s;
+}
+
+.theme-toggle:hover {
+    background: var(--primary);
+    color: white;
+    border-color: var(--primary);
+}
+
+[data-theme="dark"] .theme-toggle {
+    border-color: var(--border-dark);
+}
+
+[data-theme="dark"] .theme-toggle:hover {
+    background: var(--primary);
+    border-color: var(--primary);
+}
+
+/* Navigation */
+.nav {
+    background: rgba(255, 255, 255, 0.98);
+    backdrop-filter: blur(10px);
+}
+
+[data-theme="dark"] .nav {
+    background: rgba(26, 26, 26, 0.98);
+}
+
+/* Hero Stats */
+.hero-stats .stat-number {
+    color: var(--primary);
+}
+
+[data-theme="dark"] .hero-stats .stat-number {
+    color: var(--text-light);
+}
+
+.hero-stats .stat-label {
+    color: var(--secondary);
+}
+
+[data-theme="dark"] .hero-stats .stat-label {
+    color: var(--secondary);
+}
+
+/* Project Category */
+.project-category {
+    color: var(--secondary);
+}
+
+[data-theme="dark"] .project-category {
+    color: var(--secondary);
+}
+
+/* Skills */
+.skill {
+    border-color: var(--border-light);
+    color: var(--secondary);
+}
+
+[data-theme="dark"] .skill {
+    border-color: var(--border-light);
+    color: var(--secondary);
+}
+
+.skill:hover {
+    border-color: var(--primary);
+    color: var(--primary);
+}
+
+[data-theme="dark"] .skill:hover {
+    border-color: var(--primary);
+    color: var(--primary);
+}
+
+/* Resume */
+.resume-role {
+    color: var(--secondary);
+}
+
+[data-theme="dark"] .resume-role {
+    color: var(--secondary);
+}
+
+.resume-date {
+    color: var(--secondary);
+}
+
+[data-theme="dark"] .resume-date {
+    color: var(--secondary);
+}
+
+/* Contact Form */
+.form-group input:focus,
+.form-group textarea:focus {
+    border-color: var(--primary);
+}
+
+[data-theme="dark"] .form-group input:focus,
+[data-theme="dark"] .form-group textarea:focus {
+    border-color: var(--primary);
+}
+
+/* Settings */
+.settings-switch {
+    background: var(--border-light);
+}
+
+[data-theme="dark"] .settings-switch {
+    background: var(--border-dark);
+}
+
+.settings-switch input:checked + .settings-switch::before {
+    background: var(--primary);
+}
+
+[data-theme="dark"] .settings-switch input:checked + .settings-switch::before {
+    background: var(--primary);
+}
+
+/* Footer */
+.footer {
+    background: var(--primary);
+    color: white;
+}
+
+.footer .heart {
+    color: var(--success);
+}
