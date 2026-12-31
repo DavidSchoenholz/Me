@@ -1,0 +1,13 @@
+# HTML files
+*.html
+*.htm
+
+# CSS files
+*.css
+
+# JavaScript files
+*.js
+
+# Build output
+dist/
+build/
