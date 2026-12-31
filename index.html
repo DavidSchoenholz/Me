@@ -1,352 +1,44 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>David Schoenholz | Urban Innovation Portfolio</title>
-  <link rel="stylesheet" href="styles/main.css">
-  <link rel="stylesheet" href="styles/theme.css">
-</head>
-<body>
-  <nav id="navbar" class="nav">
-    <div class="nav-content">
-      <div class="nav-logo">
-        <span class="logo-text">DS</span>
-        <span class="logo-subtitle">Urban Innovation</span>
-      </div>
-      <ul class="nav-links">
-        <li><a href="#about">About</a></li>
-        <li><a href="#projects">Projects</a></li>
-        <li><a href="#resume">Resume</a></li>
-        <li><a href="#blog">Blog</a></li>
-        <li><a href="#contact">Contact</a></li>
-        <li class="theme-toggle"><button id="themeToggle">🌙</button></li>
-      </ul>
-    </div>
-  </nav>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>David Schoenholz - Portfolio</title>
+    <style>
+        :root { --primary: #2563eb; --secondary: #64748b; --accent: #0ea5e9; --success: #22c55e; }
+        body { font-family: -apple-system, BlinkMacSystemFont, sans-serif; background: #f8fafc; color: #1e293b; line-height: 1.6; }
+        .container { max-width: 1200px; margin: 0 auto; padding: 0 2rem; }
+        header { background: #fff; border-bottom: 1px solid #e2e8f0; padding: 2rem 0; }
+        nav { display: flex; justify-content: space-between; align-items: center; margin-bottom: 2rem; }
+        .logo { font-size: 1.5rem; font-weight: 700; color: #2563eb; }
+        .nav-links a { color: #64748b; text-decoration: none; margin-right: 1.5rem; }
+        .nav-links a:hover { color: #2563eb; }
+        .profile-pic { width: 5rem; height: 5rem; background: linear-gradient(135deg, #2563eb, #0ea5e9); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white; font-weight: 700; margin-right: 2rem; }
+        .hero { background: #2563eb; color: white; padding: 4rem 0; text-align: center; }
+        .hero h1 { font-size: 3rem; margin-bottom: 1rem; }
+        .hero p { margin-bottom: 2rem; }
+        .hero-buttons { display: flex; gap: 1rem; justify-content: center; }
+        .btn { padding: 0.75rem 1.5rem; border-radius: 0.5rem; font-weight: 600; text-decoration: none; }
+        .btn-primary { background: white; color: #2563eb; }
+        .btn-secondary { background: #2563eb; color: white; }
+        .stats { display: flex; flex-wrap: wrap; justify-content: center; gap: 2rem; padding: 3rem 0; }
+        .stat-card { text-align: center; padding: 1.5rem; background: #fff; border-radius: 0.5rem; box-shadow: 0 4px 6px -1px rgba(0,0,0,0.1); }
+        .stat-number { font-size: 2.5rem; font-weight: 700; color: #2563eb; }
+        .stat-label { color: #64748b; margin-top: 0.5rem; }
+        .main { padding: 2rem 0; }
+        .section { padding: 3rem 0; }
+        .section-header { display: flex; justify-content: space-between; margin-bottom: 2rem; }
+        .section-title { font-size: 1.8rem; }
+        .card-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem; }
+        .card { background: #fff; border-radius: 0.5rem; padding: 2rem; box-shadow: 0 4px 6px -1px rgba(0,0,0,0.1); }
+        .card h3 { margin-bottom: 1rem; }
+        .card p { color: #64748b; margin-bottom: 1.5rem; }
+        .card .tag { display: inline-block; background: #2563eb; color: white; padding: 0.25rem 0.75rem; border-radius: 2rem; font-size: 0.75rem; margin-bottom: 0.5rem; }
+        .card .tag.primary { border-color: #2563eb; color: #2563eb; }
+        .contact-form { background: #fff; padding: 2rem; }
+        .form-group { margin-bottom: 1.5rem; }
+        .form-input { width: 100%; padding: 0.75rem; border: 1px solid #e2e8f0; border-radius: 0.5rem; }
+        .contact-info { margin-top: 2rem; }
+        .footer { background: #1e293b; color: white; padding: 2rem 0; text-align: center; }
+    </style>
+</body></html>
 
-  <main class="main">
-    <!-- Hero Section -->
-    <section id="hero" class="hero">
-      <div class="hero-content">
-        <h1 class="hero-title">David Schoenholz</h1>
-        <p class="hero-subtitle">Master of Urban Innovation</p>
-        <div class="hero-cta">
-          <a href="#projects" class="btn btn-primary">View Work</a>
-          <a href="#resume" class="btn btn-secondary">Download Resume</a>
-        </div>
-      </div>
-      <div class="hero-stats">
-        <div class="stat-item">
-          <span class="stat-number">15+</span>
-          <span class="stat-label">Projects</span>
-        </div>
-        <div class="stat-item">
-          <span class="stat-number">8+</span>
-          <span class="stat-label">Years Experience</span>
-        </div>
-        <div class="stat-item">
-          <span class="stat-number">20+</span>
-          <span class="stat-label">Publications</span>
-        </div>
-      </div>
-    </section>
-
-    <!-- About Section -->
-    <section id="about" class="section">
-      <h2 class="section-title">About Me</h2>
-      <div class="about-grid">
-        <div class="about-image">
-          <div class="placeholder-avatar">DS</div>
-        </div>
-        <div class="about-content">
-          <h3>Professional Summary</h3>
-          <p class="about-text">
-            Master of Urban Innovation with 8+ years of experience in smart city planning, urban management, and asset management. Proficient in GIS technology, urban planning principles, and data visualization tools. Dedicated to creating sustainable, inclusive, and efficient urban environments through innovative planning strategies and data-driven approaches.
-          </p>
-          <div class="about-skills">
-            <h4>Technical Skills</h4>
-            <div class="skills-list">
-              <span class="skill">ArcGIS Pro</span>
-              <span class="skill">Excel</span>
-              <span class="skill">Power BI</span>
-              <span class="skill">SQL</span>
-              <span class="skill">Urban Planning</span>
-              <span class="skill">GIS</span>
-              <span class="skill">Project Management</span>
-              <span class="skill">Python</span>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Projects Section -->
-    <section id="projects" class="section">
-      <h2 class="section-title">Projects</h2>
-      <div class="projects-grid">
-        <div class="project-card">
-          <div class="project-header">
-            <h3>Urban Transit Modernization</h3>
-            <span class="project-category">Urban Planning</span>
-          </div>
-          <div class="project-desc">
-            Comprehensive redesign of city-wide transit infrastructure, integrating BRT systems, electric micro-mobility, and real-time passenger information systems.
-          </div>
-          <div class="project-tech">
-            <span>GIS Mapping</span>
-            <span>Public Data</span>
-            <span>Stakeholder Analysis</span>
-          </div>
-          <div class="project-link">
-            <a href="#" class="btn btn-small">View Details</a>
-          </div>
-        </div>
-        <div class="project-card">
-          <div class="project-header">
-            <h3>CycleShare Network</h3>
-            <span class="project-category">Asset Management</span>
-          </div>
-          <div class="project-desc">
-            Asset management and performance analysis of e-bike sharing network covering 3,000+ bikes across 400+ neighborhoods.
-          </div>
-          <div class="project-tech">
-            <span>Asset Analysis</span>
-            <span>Public Data</span>
-            <span>Performance Metrics</span>
-          </div>
-          <div class="project-link">
-            <a href="#" class="btn btn-small">View Details</a>
-          </div>
-        </div>
-        <div class="project-card">
-          <div class="project-header">
-            <h3>Smart City Analytics</h3>
-            <span class="project-category">Data Analytics</span>
-          </div>
-          <div class="project-desc">
-            Built dashboard system aggregating 15+ city datasets, visualizing trends and KPIs for city leaders.
-          </div>
-          <div class="project-tech">
-            <span>GIS</span>
-            <span>Public Data</span>
-            <span>Data Viz</span>
-          </div>
-          <div class="project-link">
-            <a href="#" class="btn btn-small">View Details</a>
-          </div>
-        </div>
-        <div class="project-card">
-          <div class="project-header">
-            <h3>Community Engagement Initiative</h3>
-            <span class="project-category">Community Work</span>
-          </div>
-          <div class="project-desc">
-            200+ neighborhood leaders trained on inclusive planning practices and data visualization tools.
-          </div>
-          <div class="project-tech">
-            <span>Community Outreach</span>
-            <span>Public Speaking</span>
-            <span>Project Mgmt</span>
-          </div>
-          <div class="project-link">
-            <a href="#" class="btn btn-small">View Details</a>
-          </div>
-        </div>
-        <div class="project-card">
-          <div class="project-header">
-            <h3>Public Policy Analysis</h3>
-            <span class="project-category">Public Policy</span>
-          </div>
-          <div class="project-desc">
-            Analyzed 10+ local policies, identified gaps, and provided data-driven recommendations for city leadership.
-          </div>
-          <div class="project-tech">
-            <span>Policy Analysis</span>
-            <span>Data Analysis</span>
-            <span>Reporting</span>
-          </div>
-          <div class="project-link">
-            <a href="#" class="btn btn-small">View Details</a>
-          </div>
-        </div>
-        <div class="project-card">
-          <div class="project-header">
-            <h3>Transit Accessibility Audit</h3>
-            <span class="project-category">Urban Planning</span>
-          </div>
-          <div class="project-desc">
-            Accessibility audit of 200+ transit stops, identifying barriers and providing recommendations for improvements.
-          </div>
-          <div class="project-tech">
-            <span>Audit</span>
-            <span>Public Data</span>
-            <span>Recommendations</span>
-          </div>
-          <div class="project-link">
-            <a href="#" class="btn btn-small">View Details</a>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Resume Section -->
-    <section id="resume" class="section">
-      <h2 class="section-title">Resume & Experience</h2>
-      <div class="resume-container">
-        <div class="resume-card">
-          <div class="resume-header">
-            <h3>Senior City Planner</h3>
-            <span class="resume-role">City of Belleville</span>
-            <span class="resume-date">2021 - Present</span>
-          </div>
-          <ul class="resume-content">
-            <li><strong>Asset Management Analyst:</strong> Manage citywide asset portfolio ($450M+), conduct quarterly audits, track utilization rates.</li>
-            <li><strong>Planning Clerk:</strong> Document and coordinate 200+ planning projects, prepare technical reports for city leadership.</li>
-            <li><strong>Public Speaking:</strong> Present city-wide planning updates to 50+ stakeholders including mayors, city council members, and community leaders.</li>
-            <li><strong>GIS Expert:</strong> Conduct spatial analysis for 15+ city initiatives, create GIS dashboards for city leadership.</li>
-            <li><strong>Excel/Power BI:</strong> Build data visualization dashboards, automate data collection processes, create professional reports.</li>
-          </ul>
-        </div>
-        <div class="resume-card">
-          <div class="resume-header">
-            <h3>Master's Student</h3>
-            <span class="resume-role">Urban Planning</span>
-            <span class="resume-date">2020 - 2024</span>
-          </div>
-          <ul class="resume-content">
-            <li><strong>Thesis:</strong> "Evaluating Equity in Transit Planning: A Spatial Analysis Approach"</li>
-            <li><strong>Coursework:</strong> Advanced Urban Systems, GIS Analysis, Public Policy, Community Engagement</li>
-            <li><strong>Fieldwork:</strong> Conducted 100+ interviews with residents, analyzed 50+ transit routes, assessed 200+ stops.</li>
-            <li><strong>Expertise:</strong> Master of Urban Innovation, Master of Urban Innovation</li>
-          </ul>
-        </div>
-      </div>
-    </section>
-
-    <!-- Blog Section -->
-    <section id="blog" class="section">
-      <h2 class="section-title">Blog & Articles</h2>
-      <div class="blog-grid">
-        <article class="blog-card">
-          <h3><span class="blog-tag">#1</span> The Future of Transit: Why BRT is the Smart Choice</h3>
-          <p>Comprehensive analysis of Bus Rapid Transit systems in 2024, covering economics, infrastructure, and equity considerations.</p>
-          <div class="blog-meta">
-            <span class="blog-category">Urban Planning</span>
-            <span class="blog-date">Oct 15, 2024</span>
-          </div>
-          <a href="#" class="btn btn-small">Read Article</a>
-        </article>
-        <article class="blog-card">
-          <h3><span class="blog-tag">#2</span> Urban Equity: Beyond the Numbers</h3>
-          <p>How transit planning can be redesigned to serve vulnerable populations, with practical examples from successful cities.</p>
-          <div class="blog-meta">
-            <span class="blog-category">Community Work</span>
-            <span class="blog-date">Sep 28, 2024</span>
-          </div>
-          <a href="#" class="btn btn-small">Read Article</a>
-        </article>
-        <article class="blog-card">
-          <h3><span class="blog-tag">#3</span> Master of Urban Innovation: My Journey</h3>
-          <p>Personal narrative about how a planning degree transformed my career trajectory and approach to urban challenges.</p>
-          <div class="blog-meta">
-            <span class="blog-category">Career</span>
-            <span class="blog-date">Aug 12, 2024</span>
-          </div>
-          <a href="#" class="btn btn-small">Read Article</a>
-        </article>
-        <article class="blog-card">
-          <h3><span class="blog-tag">#4</span> GIS as a City Tool: Beyond the Map</h3>
-          <p>How geographic information systems are becoming essential tools for urban leaders and decision-makers.</p>
-          <div class="blog-meta">
-            <span class="blog-category">Technical</span>
-            <span class="blog-date">Jul 30, 2024</span>
-          </div>
-          <a href="#" class="btn btn-small">Read Article</a>
-        </article>
-        <article class="blog-card">
-          <h3><span class="blog-tag">#5</span> Sustainable Transit: Beyond the Bus</h3>
-          <p>How micro-mobility and electric transport can transform urban mobility while reducing emissions and costs.</p>
-          <div class="blog-meta">
-            <span class="blog-category">Urban Planning</span>
-            <span class="blog-date">Jun 18, 2024</span>
-          </div>
-          <a href="#" class="btn btn-small">Read Article</a>
-        </article>
-      </div>
-    </section>
-
-    <!-- Contact Section -->
-    <section id="contact" class="section">
-      <h2 class="section-title">Contact</h2>
-      <div class="contact-container">
-        <div class="contact-info">
-          <h3>Let's Connect</h3>
-          <p>I'm open to discussing urban planning, asset management, and public policy initiatives.</p>
-          <div class="contact-details">
-            <div class="contact-item">
-              <span class="contact-label">Email</span>
-              <span class="contact-value">hello@david-schoenholz.com</span>
-            </div>
-            <div class="contact-item">
-              <span class="contact-label">Location</span>
-              <span class="contact-value">Toronto, ON, Canada</span>
-            </div>
-          </div>
-        </div>
-        <form class="contact-form">
-          <div class="form-group">
-            <label for="name">Name</label>
-            <input type="text" id="name" name="name" required>
-          </div>
-          <div class="form-group">
-            <label for="email">Email</label>
-            <input type="email" id="email" name="email" required>
-          </div>
-          <div class="form-group">
-            <label for="message">Message</label>
-            <textarea id="message" name="message" rows="4" required></textarea>
-          </div>
-          <button type="submit" class="btn btn-primary">Send Message</button>
-        </form>
-      </div>
-    </section>
-
-    <!-- Settings Section -->
-    <section class="section">
-      <h2 class="section-title">Settings</h2>
-      <div class="settings-grid">
-        <div class="settings-card">
-          <h3>Dark Mode</h3>
-          <div class="settings-toggle">
-            <input type="checkbox" id="darkModeToggle">
-            <label for="darkModeToggle" class="settings-switch"></label>
-          </div>
-        </div>
-        <div class="settings-card">
-          <h3>Font Size</h3>
-          <div class="settings-toggle">
-            <input type="range" id="fontSize" min="12" max="24" value="16">
-            <span id="fontSizeValue">16</span>
-          </div>
-        </div>
-        <div class="settings-card">
-          <h3>Language</h3>
-          <div class="settings-toggle">
-            <input type="radio" name="language" value="en" checked>
-            <label for="language-en">English</label>
-            <input type="radio" name="language" value="es">
-            <label for="language-es">Español</label>
-          </div>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <footer class="footer">
-    <p>&copy; 2024 David Schoenholz. Built with <span class="heart">♥</span> and Urban Innovation philosophy.</p>
-  </footer>
-
-  <script src="scripts/main.js"></script>
-</body>
-</html>
